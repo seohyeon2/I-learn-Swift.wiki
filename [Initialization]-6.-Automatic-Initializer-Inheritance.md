@@ -29,10 +29,10 @@ If your subclass provides an implementation of all of its superclass designated 
 
 이러한 규칙은 하위 클래스가 편의 이니셜라이저를 추가하는 경우에도 적용 됩니다.
 
-> 💡NOTE<br/>
+>💡 NOTE<br/>
 A subclass can implement a superclass designated initializer as a subclass convenience initializer as part of satisfying rule 2.
 
-💡노트<br/>
+💡 노트<br/>
 서브 클래스는 규칙 2를 만족하는 일부로 서브클래스 편의 이니셜라이저로서 슈퍼클래스 지정 이니셜라이저를 구현할 수 있습니다.
 
 > Designated and Convenience Initializers in Action
