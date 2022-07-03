@@ -1,5 +1,3 @@
-## Closures Are Reference Types
-
 > In the example above, `incrementBySeven` and incrementByTen are constants, but the closures these constants refer to are still able to increment the `runningTotal` variables that they have captured.
 
 위의 예에서 `incrementBySeven` 및 incrementByTen은 상수이지만 이러한 상수가 참조하는 클로저는 캡쳐한 `runningTotal` 변수를 계속 증가시킬 수 있습니다.
@@ -19,3 +17,16 @@
 > This also means that if you assign a closure to two different constants or variables, both of those constants or variables refer to the same closure.
 
 이것은 또한 두 개의 서로 다른 상수 또는 변수에 클로저를 할당하는 경우 해당 상수 또는 변수가 모두 동일한 클로저를 참조한다는 것을 의미 합니다.
+
+```swift
+let alsoIncrementByTen = incrementByTen
+alsoIncrementByTen()
+// returns a value of 50
+
+incrementByTen()
+// returns a value of 60
+```
+
+> The example above shows that calling `alsoIncrementByTen` is the same as calling `incrementByTen`. Because both of them refer to the same closure, they both increment and return the same running total.
+                                                            
+위의 예는 `alsoIncrementByTeb`을 호출하는 것이 `incrementByTen`을 호출하는 것과 동일함을 보여 줍니다. 둘 다 동일한 클로저를 참조하기 때문에 둘 다 동일한 누계를 증가시키고 반환 합니다.
